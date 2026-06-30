@@ -1,0 +1,26 @@
+name: newscope
+description: Healing kaleidoscope app with a hidden Jiao Shi Yi Lin divination feature.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sensors_plus: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+    - assets/yinyang.png
+    - assets/64/
+    - assets/txt/
